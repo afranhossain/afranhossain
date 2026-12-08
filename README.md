@@ -29,4 +29,4 @@ Built on Cloudflare Pages + D1, with a 3D night-bazar scene in Three.js and ligh
 
 ---
 
-<p align="center"><sub>Based in Riyadh, Saudi Arabia · Open to interesting projects</sub></p>
+<p align="center"><sub>Based in Riyadh, Saudi Arabia</sub></p>
